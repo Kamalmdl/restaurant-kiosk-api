@@ -12,7 +12,7 @@ Restoran kiosklarından sifariş qəbul edən və mətbəxin sifarişləri idar�
 
 ## Layihəni necə işə salmaq
 
-Tələb: **JDK 17 və ya daha yeni** (`java -version` ilə yoxla). Maven-i ayrıca quraşdırmaq lazım deyil.
+Tələb: **JDK 24 və ya daha yeni** (`java -version` ilə yoxla). Maven-i ayrıca quraşdırmaq lazım deyil.
 
 **Mac / Linux:**
 ```bash
