@@ -4,7 +4,7 @@ Restoran kiosklarından sifariş qəbul edən və mətbəxin sifarişləri idar�
 
 ## Texnologiyalar
 
-- Java 17, Spring Boot 3.3.5, Maven (Maven Wrapper daxildir)
+- Java 24, Spring Boot 3.3.5, Maven (Maven Wrapper daxildir)
 - Spring Data JPA (Hibernate) + SQLite
 - Bean Validation
 - springdoc-openapi 2.6.0 (Swagger UI)
